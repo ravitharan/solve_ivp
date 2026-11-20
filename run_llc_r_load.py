@@ -4,6 +4,11 @@ from matplotlib.backend_bases import MouseButton
 import sol_ivp
 import sys
 
+'''
+Use vim's gx command to open following file
+./llc_r_load.html
+'''
+
 def OneClick(event):
     if event.button is MouseButton.RIGHT:
         print(f'{round(event.xdata)}{round(event.ydata)}')
